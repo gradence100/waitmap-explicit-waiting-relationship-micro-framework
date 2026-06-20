@@ -1,0 +1,34 @@
+{
+  "schema_version": "waitmap_demo_evidence_v1",
+  "project": "waitmap: Explicit waiting-relationship micro-framework",
+  "command": "npm run demo",
+  "network_calls": false,
+  "external_writes": false,
+  "generated_files": [
+    "docs/demo-transcript.md",
+    "evidence/waitmap-demo.json",
+    "evidence/waitmap-demo.md"
+  ],
+  "trace": [
+    "validate ok: 4 nodes",
+    "wave 1 ready: install",
+    "start install",
+    "complete install",
+    "wave 2 ready: test, pack",
+    "start test",
+    "start pack",
+    "complete test",
+    "complete pack",
+    "wave 3 ready: publishCheck",
+    "start publishCheck",
+    "complete publishCheck"
+  ],
+  "results": {
+    "install": "dependencies ready",
+    "test": "tests passed",
+    "pack": "package packed",
+    "publishCheck": "checked after install, test, pack"
+  },
+  "cycle_proof": "a -> b -> a",
+  "pass": true
+}

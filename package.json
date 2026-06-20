@@ -1,0 +1,50 @@
+{
+  "name": "waitmap-explicit-waiting-relationship-micro-framework",
+  "version": "0.1.0",
+  "description": "A zero-dependency wait-for graph micro-framework for local scripts and small agent workflows.",
+  "private": false,
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "test",
+    "fixtures",
+    "examples",
+    "starter",
+    "docs",
+    "benchmark",
+    "evidence",
+    "scripts",
+    "README.md",
+    "SPEC.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    ".github"
+  ],
+  "scripts": {
+    "demo": "node examples/basic-app/run-demo.js",
+    "test": "node --test",
+    "pack:smoke": "node scripts/pack-smoke.js"
+  },
+  "keywords": [
+    "wait-for",
+    "workflow",
+    "dependency-graph",
+    "local-first",
+    "framework"
+  ],
+  "license": "MIT",
+  "projectArchetype": "framework",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gradence100/waitmap-explicit-waiting-relationship-micro-framework.git"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

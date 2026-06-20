@@ -1,0 +1,9 @@
+{
+  "name": "release-smoke-fixture",
+  "nodes": {
+    "install": { "value": "dependencies ready" },
+    "test": { "waitFor": ["install"], "value": "tests passed" },
+    "pack": { "waitFor": ["install"], "value": "package packed" },
+    "publishCheck": { "waitFor": ["test", "pack"], "value": "publish checks passed" }
+  }
+}

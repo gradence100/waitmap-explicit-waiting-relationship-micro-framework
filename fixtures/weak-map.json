@@ -1,0 +1,6 @@
+{
+  "name": "weak-fixture",
+  "nodes": {
+    "test": { "waitFor": ["install"] }
+  }
+}

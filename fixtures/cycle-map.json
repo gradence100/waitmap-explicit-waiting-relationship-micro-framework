@@ -1,0 +1,7 @@
+{
+  "name": "cycle-fixture",
+  "nodes": {
+    "a": { "waitFor": ["b"] },
+    "b": { "waitFor": ["a"] }
+  }
+}
